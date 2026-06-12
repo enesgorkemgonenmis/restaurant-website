@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restoran Sitesi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+    <header>
+        <h1>Lezzetli Yemekler</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#">Anasayfa</a></li>
+                <li><a href="#">Menüler</a></li>
+                <li><a href="#">Hakkımızda</a></li>
+                <li><a href="#">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="search-container">
+        <input type="text" placeholder="Yemek Ara..." />
+        <button type="submit">Ara</button>
+    </div>
+
+    <div class="hero">
+        <h1>Lezzetli Yemeklerin Tek Adresi</h1>
+        <p>Lezzetli yemekler size bir tık uzakta...</p>
+        <a href="#" class="button">Yemekleri Keşfet</a>
+    </div>
+
+    <section class="discounted">
+        <h2>İndirimli Yemekler</h2>
+
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="img/iskender.jpeg" alt="">
+                <h3>İskender</h3>
+                <p>Yoğurt ve tereyağı ile soslanmış döner üzerine yapılan lezzetli bir yemek.</p>
+                <span><del>30 TL</del> &nbsp; 20 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/adana-kebap.jpeg" alt="">
+                <h3>Adana Kebap</h3>
+                <p>İnce kıyılmış dana etiyle yapılan, közlenmiş sebzelerle servis edilen nefis bir kebap çeşidi.</p>
+                <span><del>35 TL</del> &nbsp; 25 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/lahmacun.jpeg" alt="">
+                <h3>Lahmacun</h3>
+                <p>ince hamur üstüne dana kıyması, soğan ve baharatlarla yapılan yemek çeşidi.</p>
+                <span><del>15 TL</del> &nbsp; 10 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured">
+        <h2>Popüler Yemekler</h2>
+
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="img/icli-kofte.jpg" alt="">
+                <h3>İçli Köfte</h3>
+                <p>Bulgurun içine kıyma konularak hazırlanan, kızartılarak servis edilen bir lezzet.</p>
+                <span>10 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+
+                <span class="tag">Popüler</span>
+            </div>
+        
+            <div class="menu-item">
+                <img src="img/imam-bayildi.jpg" alt="">
+                <h3>İmam Bayıldı</h3>
+                <p>Biber ve domatesle doldurulmuş, zeytinyağı ile pişirilen bir sebze yemeği.</p>
+                <span>18 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+
+                <span class="tag">Popüler</span>
+            </div>
+        
+            <div class="menu-item">
+                <img src="img/karniyarik.jpg" alt="">
+                <h3>Karnıyarık</h3>
+                <p>Patlıcanın ortadan ikiye ayrılıp içine kıyma harcı doldurulmasıyla yapılan bir yemek.</p>
+                <span>10 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+
+                <span class="tag">Popüler</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu">
+        <h2>Tüm Yemekler</h2>
+
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="img/kuru-fasulye.jpg" alt="Kuru Fasulye">
+                <h3>Kuru Fasulye</h3>
+                <p>Kuru fasulyenin ağır ağır haşlanarak pişirilmesiyle oluşturulan enfes bir yemek.</p>
+                <span>18 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/pide.jpg" alt="Pide">
+                <h3>Pide</h3>
+                <p>Üzerine sucuk, peynir, kıyma veya kuşbaşı et konulan, çıtır hamurlu bir lezzet.</p>
+                <span>25 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/baklava.jpg" alt="Baklava">
+                <h3>Baklava</h3>
+                <p>Fıstık, şerbet ve ince yufkayla hazırlanan geleneksel bir tatlı çeşidi.</p>
+                <span>15 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/beyran-corbasi.jpg" alt="Beyran Çorbası">
+                <h3>Beyran Çorbası</h3>
+                <p>Et, pirinç ve sarımsakla hazırlanan yöresel ve oldukça doyurucu bir çorba.</p>
+                <span>22 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/bulgur-pilavi.jpg" alt="Bulgur Pilavı">
+                <h3>Bulgur Pilavı</h3>
+                <p>Domates ve biber salçasıyla lezzetlendirilmiş geleneksel tane tane bulgur pilavı.</p>
+                <span>12 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/etli-karnabahar.jpg" alt="Etli Karnabahar">
+                <h3>Etli Karnabahar</h3>
+                <p>Karnabaharın dana eti ve hafif domates sosuyla buluştuğu nefis ev yemeği.</p>
+                <span>20 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/etli-nohut.jpg" alt="Etli Nohut">
+                <h3>Etli Nohut</h3>
+                <p>Kuşbaşı etle usulünce pişirilmiş, sofraların vazgeçilmezi sulu nohut yemeği.</p>
+                <span>18 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/etli-yaprak-sarma.jpg" alt="Etli Yaprak Sarma">
+                <h3>Etli Yaprak Sarma</h3>
+                <p>Taze asma yapraklarına sarılmış, bol kıymalı ve baharatlı lezzet şöleni.</p>
+                <span>24 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/firinda-patates.jpg" alt="Fırında Patates">
+                <h3>Fırında Patates</h3>
+                <p>Özel baharatlarla harmanlanıp kızarana kadar fırınlanmış çıtır patates dilimleri.</p>
+                <span>10 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/hamsili-pilav.jpg" alt="Hamsili Pilav">
+                <h3>Hamsili Pilav</h3>
+                <p>Karadeniz'in incisi taze hamsi ile iç pilavın muhteşem uyumu.</p>
+                <span>30 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/izmir-kofte.jpg" alt="İzmir Köfte">
+                <h3>İzmir Köfte</h3>
+                <p>Patates, biber ve domates sosuyla birlikte fırınlanmış enfes sulu köfteler.</p>
+                <span>25 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/kuru-kofte.jpg" alt="Kuru Köfte">
+                <h3>Kuru Köfte</h3>
+                <p>Dışı çıtır, içi yumuşacık ve baharatlı anne usulü kızarmış köfte.</p>
+                <span>22 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/manti.jpg" alt="Mantı">
+                <h3>Mantı</h3>
+                <p>İnce hamur içinde kıyma dolgusu, yoğurt ve özel salça sosuyla servis edilen klasik.</p>
+                <span>28 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/mevsim-salata.jpg" alt="Mevsim Salata">
+                <h3>Mevsim Salata</h3>
+                <p>Taze mevsim yeşillikleri, zeytinyağı ve taze sıkılmış limon sosuyla hafif salata.</p>
+                <span>8 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/patlican-kebabi.jpg" alt="Patlıcan Kebabı">
+                <h3>Patlıcan Kebabı</h3>
+                <p>Közlenmiş patlıcan ve zırh kıymasının şişte buluştuğu efsanevi Güneydoğu lezzeti.</p>
+                <span>35 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/tavuklu-pilav.jpg" alt="Tavuklu Pilav">
+                <h3>Tavuklu Pilav</h3>
+                <p>Tane tane dökülen tereyağlı pirinç pilavı üzerinde haşlanmış didiklenmiş tavuk eti.</p>
+                <span>16 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/yaprak-sarma.jpg" alt="Zeytinyağlı Yaprak Sarma">
+                <h3>Yaprak Sarma</h3>
+                <p>Zeytinyağlı, kuş üzümlü ve dolmalık fıstıklı nefis iç harcıyla asma yaprağı sarması.</p>
+                <span>18 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="img/yogurtlu-kabak.jpg" alt="Yoğurtlu Kabak">
+                <h3>Yoğurtlu Kabak</h3>
+                <p>Hafifçe sotelenmiş kabakların taze sarımsaklı yoğurt ve dereotu ile buluşması.</p>
+                <span>12 TL</span>
+                <button class="order-button">Sipariş Ver</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>
+            &copy;
+            2026 Lezzetli Yemekler Web Sitesi |
+            <a href="#" target="_blank">Görkem Gönenmiş</a>
+        </p>
+    </footer>
+</body>
+</html>
